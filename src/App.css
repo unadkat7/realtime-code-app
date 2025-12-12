@@ -1,0 +1,261 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #0F0F14;
+    color: #fff;
+}
+
+input, button {
+    font-family: inherit;
+}
+
+/* ==========================
+   HOMEPAGE
+========================== */
+
+.homePageWrapper {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, #181920, #0F0F14 80%);
+}
+
+.formWrapper {
+    background: #181920;
+    width: 420px;
+    padding: 34px;
+    border-radius: 14px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.homePageLogo {
+    display: block;
+    height: 70px;
+    margin: 0 auto 25px auto;
+}
+
+.mainLabel {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #E5E7EB;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.inputBox {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: #14151A;
+    color: white;
+    font-size: 15px;
+    transition: 0.25s ease;
+}
+
+.inputBox:focus {
+    border-color: #6C5CE7;
+    outline: none;
+}
+
+.btn {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.joinBtn {
+    background: linear-gradient(135deg, #6C5CE7, #4834D4);
+    margin-top: 10px;
+    color: white;
+}
+
+.joinBtn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #7D6BFF, #5240E2);
+}
+
+.createInfo {
+    text-align: center;
+    margin-top: 18px;
+    color: #9CA3AF;
+}
+
+.createNewBtn {
+    color: #6C5CE7;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.createNewBtn:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #9CA3AF;
+    font-size: 14px;
+    padding-bottom: 12px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer a {
+    color: #6C5CE7;
+}
+
+footer a:hover {
+    color: #7D6BFF;
+}
+
+/* ==========================
+   EDITOR LAYOUT
+========================== */
+
+.mainWrap {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    height: 100vh;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.aside {
+    background: #181920;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+.logoImage {
+    height: 55px;
+    margin-bottom: 25px;
+}
+
+.asideInner {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.clientsList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.client {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.userName {
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Bottom Buttons */
+.bottomControls {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.copyBtn {
+    background: #6C5CE7;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.copyBtn:hover {
+    background: #7D6BFF;
+}
+
+.leaveBtn {
+    background: #00B894;
+    padding: 12px;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.leaveBtn:hover {
+    background: #009d7b;
+}
+
+/* ==========================
+   EDITOR (CodeMirror)
+========================== */
+
+.editorWrapper {
+    background: #111117;
+    height: 100vh;
+}
+
+.CodeMirror {
+    height: 100vh !important;
+  
+    padding-top: 20px;
+    font-size: 17px;
+}
+
+/* Line number bar */
+.CodeMirror-gutters {
+   
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.CodeMirror-linenumber {
+    color: #6C6C7A !important;
+}
+
+/* Cursor */
+.CodeMirror-cursor {
+    border-left: 2px solid #6C5CE7 !important;
+}
+
+/* Text selection */
+.CodeMirror-selected {
+    background: rgba(108, 92, 231, 0.3) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #444;
+}
